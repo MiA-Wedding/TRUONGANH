@@ -20,7 +20,7 @@ const WEDDING_CONFIG = {
   doorLeft: "assets/A.png",
   doorRight: "assets/B.png",
 
-  music: "assets/Music.mp3",
+  music: "assets/LE DUONG 2.mp3",
 
   effectImage: "assets/effect.png",
   effectEnabled: true,
